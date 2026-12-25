@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umrah, Hajj and tour packages | Your Travel Agency</title>
+<meta name="description" content="Umrah, Hajj and tour packages with clear dates, prices and day-by-day plans.">
+<meta name="theme-color" content="#12283f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 30V15C4 8 9 4 16 1c7 3 12 7 12 14v15z' fill='%2312283f'/%3E%3Cpath d='M11 30V18c0-3 2-5 5-6.500 3 1.500 5 3.500 5 6.500v12z' fill='%23f2a541'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#" data-site="name">Your Travel Agency</a>
+  <nav aria-label="Main">
+    <a href="#packages">Packages</a>
+    <a href="#papers">Documents</a>
+    <a href="#ask">Contact</a>
+  </nav>
+  <a class="btn small" data-wa="Hello, I have a question about your packages.">WhatsApp</a>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>See every day of the trip before you pay.</h1>
+      <p>Umrah, Hajj and family tours with dates, prices and places left, all on one page.</p>
+      <a class="btn" href="#packages">See packages</a>
+    </div>
+    <div class="arches" aria-hidden="true" id="arches"></div>
+  </section>
+
+  <section id="packages">
+    <div class="head">
+      <h2>Choose your trip</h2>
+      <div class="filters" role="group" aria-label="Filter packages">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="umrah" aria-pressed="false">Umrah</button>
+        <button type="button" data-filter="hajj" aria-pressed="false">Hajj</button>
+        <button type="button" data-filter="tour" aria-pressed="false">Tours</button>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="list" id="list"></div>
+    <noscript><p>Please switch on JavaScript to see the packages, or call us.</p></noscript>
+  </section>
+
+  <section id="papers" class="papers">
+    <h2>What to get ready</h2>
+    <p>Rules change, so we check the current list with you before you book. Most travellers need these.</p>
+    <ul>
+      <li><b>Passport</b><span>With enough months left after your return date</span></li>
+      <li><b>Photo</b><span>Recent, on a plain background</span></li>
+      <li><b>Health papers</b><span>Any certificates asked for that season</span></li>
+      <li><b>Family proof</b><span>For children or relatives on the same booking</span></li>
+    </ul>
+  </section>
+
+  <section id="ask" class="ask">
+    <div>
+      <h2>Ask before you book</h2>
+      <p>Tell us who is travelling and when. The form opens WhatsApp or email with your message ready to send.</p>
+      <dl>
+        <dt>Phone</dt><dd><a data-tel></a></dd>
+        <dt>Email</dt><dd><a data-mail></a></dd>
+        <dt>Office</dt><dd data-site="address"></dd>
+        <dt>Open</dt><dd data-site="hours"></dd>
+      </dl>
+    </div>
+    <form id="form" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required><small></small></label>
+      <label>Package<select name="pack" id="pack"></select></label>
+      <div class="two">
+        <label>Adults<input name="adults" type="number" min="1" max="40" value="2" inputmode="numeric" required><small></small></label>
+        <label>Children<input name="children" type="number" min="0" max="40" value="0" inputmode="numeric" required><small></small></label>
+      </div>
+      <label>Anything we should know?<textarea name="note" rows="3"></textarea></label>
+      <div class="send">
+        <button class="btn" name="via" value="whatsapp">Send on WhatsApp</button>
+        <button class="btn line" name="via" value="email">Send by email</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <span data-site="name"></span>
+  <span>Sample content. Template by <a href="https://softtecher.com">SoftTecher</a></span>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
